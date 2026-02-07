@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500&family=Fascinate&display=swap" rel="stylesheet">
+
+  <link rel="icon"
+    href="https://media.giphy.com/media/wNk71OcVtOPncxNHVT/giphy.gif">
+
+  <title>Valentine's Day</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      font-family: "Fascinate", system-ui;
+      background: linear-gradient(to right, #fcd4ca, #f48ec3, #fc94b3, #f1eec8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #fff3f3;
+      font-size: clamp(1.8rem, 6vw, 3rem);
+      margin-bottom:20%;
+    }
+    h2 {
+      color: #fff3f3;
+      font-size: clamp(1.8rem, 6vw, 3rem);
+      margin-bottom:10%;
+    }
+
+    .gif img,
+    .gif1 img {
+      width: 100%;
+      max-width: 260px;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .buttons {
+      margin: 24px 0;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      padding: 14px 22px;
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: all 0.3s;
+      font-size: clamp(1rem, 4vw, 1.3rem);
+      font-family: "Fascinate", system-ui;
+    }
+
+    #yesBtn {
+      background-color: #3a7ff2;
+      color: #fcf3c4;
+    }
+
+    #noBtn {
+      background-color: #f962a0;
+      color: #fcf3c4;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 400px;
+      margin: 20px auto 0;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      backdrop-filter: blur(8px);
+    }
+
+    p {
+      font-family: "Mitr", sans-serif;
+      font-size: clamp(0.90rem, 4vw, 1.1rem);
+      color: #cd2e2e;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* .footer {
+      position: fixed;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #ffffff;
+      font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+      text-align: center;
+    } */
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Will you be my valentine? 🥺</h1>
+
+    <div class="gif">
+      <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjhpdzczYmxqOWUzZDZzb3c1MjQwbnF6NHloZTRucjhoMTdrdTE5MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/i7vpymS7uRIIvPUUlq/giphy.gif">
+    </div>
+
+    <div class="buttons">
+      <button id="yesBtn">Yes 🙂‍↕️</button>
+      <button id="noBtn">No 🙂‍↔️</button>
+    </div>
+  </div>
+
+  <!-- <div class="footer">
+    Always <span id="from">Love</span> You Alps 😘
+  </div> -->
+
+  <script>
+    const yesBtn = document.getElementById('yesBtn');
+    const noBtn = document.getElementById('noBtn');
+    const container = document.querySelector('.container');
+
+    let yesBtnSize = 1;
+    let noBtnSize = 1;
+
+    noBtn.addEventListener('click', () => {
+      yesBtnSize *= 1.2;
+      yesBtn.style.transform = `scale(${yesBtnSize})`;
+      noBtnSize -= 0.1;
+      noBtn.style.transform = `scale(${noBtnSize})`;
+    });
+
+    yesBtn.addEventListener('click', () => {
+      container.innerHTML = `
+        <h2>Yaaay! Luv U Alps❤️‍🔥</h2>
+        <div class="gif1">
+          <img src="https://media.giphy.com/media/pbKSEFrEEudOIclaL8/giphy.gif">
+        </div>
+        <div class="card">
+          <p>
+            Dear Alps,ถึงแม้ว่าเราจะทะเลาะไม่เข้าใจกันบ่อยแต่เค้ารักเธอและอยากมีเธอในทุกวันไปเรื่อยๆ 
+            <br>
+            ปล. ขอyedหน่อย🥺
+          </p>
+        </div>
+      `;
+    });
+  </script>
+
+</body>
+</html>
